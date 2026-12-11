@@ -1,4 +1,0 @@
-interface:
-  display_name: "Write Repository README"
-  short_description: "Create or refresh the repository root README"
-  default_prompt: "Use $write-root-readme to write a concise root README that reflects this repository and verifies its commands and links."

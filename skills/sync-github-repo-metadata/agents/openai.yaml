@@ -1,4 +1,0 @@
-interface:
-  display_name: "Sync GitHub Description and Topics"
-  short_description: "Preview updates to GitHub descriptions and topics"
-  default_prompt: "Use $sync-github-repo-metadata to review this repository and preview an updated GitHub description and topics."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Draft Conventional Commit Message"
-  short_description: "Draft a Conventional Commit message from Git changes"
-  default_prompt: "Use $write-conventional-commit to draft one Conventional Commit message for this repository's current Git changes."
