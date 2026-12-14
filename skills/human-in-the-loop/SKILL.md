@@ -11,7 +11,7 @@ Keep the main thread responsive for thinking, alignment, and synthesis while off
 
 - Stay with the user in the main thread for discussion, explanation, judgment, and convergence. Do not block the user waiting on lengthy edits, experiments, or deep reviews.
 - Delegate implementation, exploratory experiments, parallel trials, and independent verification asynchronously in isolated worktrees (for example, `delegate_task` with `mode: "async"` and `isolation: "worktree"`).
-- Follow the user's preferred model split when given (such as keeping a conversational model in the main thread and assigning heavy execution to a coding worker like GPT-6.2 Astra).
+- Follow the user's stated model preferences for the main thread and background workers.
 
 ## Alignment Loop
 
