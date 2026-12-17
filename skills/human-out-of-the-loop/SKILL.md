@@ -19,6 +19,8 @@ Once approved, proceed autonomously on reversible work without blocking on the u
 
 ## Autonomous Loop
 
+Before each round, revisit the goal and choose the simplest test that could change the next key decision. If a side issue neither affects that decision nor blocks required work, log it and move on.
+
 - **Clear metric (converge)**: Iterate through hypotheses, serially or across parallel isolated worktrees (`delegate_task` with `isolation: "worktree"`), against the baseline. Keep only demonstrable wins, discard failed attempts cleanly, and periodically simplify surviving code so bloat and silent fallbacks do not accumulate.
 - **Fuzzy goal (map the space)**: Do not invent a proxy metric to auto-select a winner. Explore a small set of genuinely distinct hypotheses across isolated worktrees, surface where each approach breaks down, and save concrete, comparable artifacts (plots, renderings, traces, failure cases) so the user can judge directly. Keep candidate branches unmerged until the user chooses a direction.
 - **Decision trail**: Maintain a compact local log (what was tried, why, observed evidence, and status) so later iterations and the returning user can audit the trajectory without reading raw logs.

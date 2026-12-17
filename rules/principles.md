@@ -1,5 +1,7 @@
 ## Principles
 
+**Prioritize by impact.** Before digging deeper, ask what solving the problem perfectly would change for the user. If the same effort would do more elsewhere, shift focus regardless of time already spent.
+
 ### Engineering
 
 Favor simplicity, clarity, and elegance across design and code:
