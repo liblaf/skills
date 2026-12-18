@@ -8,10 +8,11 @@ enableGlobDot: true
 maxFileSize: 500KB
 useGitignore: true
 words:
-  - golangci
+  - diátaxis
   - liblaf
+  - pydantic
+  - pyproject
   - pytest
   - rumdl
-  - shfmt
   - stylua
   - zizmor
