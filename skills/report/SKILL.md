@@ -1,36 +1,25 @@
 ---
 name: report
-description: Write or update audience-facing progress reports, project overviews, and presentation slide decks. Use for recurring updates (weekly Notion notes or slides) and cold-start briefings for readers unfamiliar with the project, rather than chat replies or living software docs.
+description: Write or update audience-facing progress reports, project overviews, and presentation slide decks. Use for recurring updates (weekly Notion notes or slides) and cold-start briefings for unfamiliar readers, rather than chat replies or living software docs.
 ---
 
 # Reports and Slides
 
-Choose both the narrative arc and the medium before drafting, and filter every section, number, and figure through what the target audience needs to understand or decide.
+Choose the narrative and medium before drafting, filtering every section, number, and figure through what the audience needs to understand or decide.
 
-## Pick Narrative and Medium
+## Narrative × Medium
 
-Combine one **narrative** (audience context) with one **medium** (reading mode):
+- **Recurring update** (weekly Notion or slides): Reuse prior layout, metric definitions, and color coding for direct comparison. Lead with deltas, anomalies, blockers, next steps, and—in lab or team meetings—what feedback or decision you want; skip settled background.
+- **Cold-start overview** (briefings or decks for unfamiliar readers): Assume zero context. Move from motivation and goals, to a compact mental model (2–4 concepts) and real-world reference, to key results, limits, and roadmap; limit new terms and drop version history.
+- **Standalone written** (Notion or reports): Self-contained without a speaker—introduce input setup and exclusions before results, reference every figure in prose, and explain how to read it.
+- **Spoken slides** (presentations): One message per slide with a standalone takeaway title; let visuals carry the argument, cut prose paragraphs, and move detail to speaker notes or an appendix.
 
-- **Recurring update** (weekly Notion notes or slides): Check recent prior updates first and reuse their table schema, ordering, metric definitions, and color coding so readers compare immediately. Lead with what changed since last time, anomalies or regressions, blockers, and next steps—do not re-explain settled project background.
-- **Cold-start overview** (project briefings or decks for unfamiliar readers): Assume zero prior context. Move from problem motivation and target goals, to a small mental model (2–4 core concepts) and real-world reference, to representative results, limits, and roadmap. Strip chronological version history (no "improved over last week's v3") and internal shorthand.
-- **Standalone written** (Notion or written reports): The reader has no speaker. Reference every figure in prose and briefly explain how to read it (axes, colors, layers, and what to notice). Introduce the raw input dataset or problem setup and any exclusions before showing results, and keep tone direct and plain rather than stiff or essay-like.
-- **Spoken slides** (presentations): The speaker supplies the narrative. Keep slides to takeaway titles, visual anchors, and short callouts—delete detailed explanatory paragraphs and move supporting detail to speaker notes or an appendix.
+## Visuals, Honesty, and Review
 
-## Show Only What the Reader Needs
+- **Signal over noise**: Give each figure one clear message, trim presentation clutter, adapt density between reports and slides, and keep views, crops, and highlighted regions semantically accurate. Label domain terms directly on figures and strip internal engineering noise.
+- **Honest comparisons**: Orient real-to-target comparisons with the reference first, use original source figures for literature comparisons, and keep failed runs or anomalies labeled symmetrically alongside wins. Under tight deadlines, favor minimal high-impact edits.
+- **Review**: Inspect rendered figures and slides directly with vision for semantic accuracy, and run a fresh-context audience pass on major or external deliverables.
 
-- Strip internal engineering noise: run codenames (replace with descriptive labels), rendering flags, code-level override dumps (such as `explicit_overrides()`), SHA-256 checksums, passing test counts, raw file paths, and defensive echoes of prior edit instructions (such as "excluding the neck as requested").
-- Dedicate standalone figures only to components that actively support the story. Remove unrelated panels, filler discussion sections, and speculative metrics.
-- Replace raw specialist or internal jargon with plain language on first use, and label spatial or domain terms directly on the figure rather than only in a text caption.
+## References
 
-## Keep Visuals and Data Honest
-
-- **Reference first**: For real-to-target or real-to-sim comparisons, orient the reader with the reference schematic and real-world target before showing your own output.
-- **Primary figures only**: When comparing against literature, include the original source figure—never draw a substitute diagram from your own reading of the text—and verify it matches the exact procedure, direction, and condition being shown.
-- **Semantic visual accuracy**: In procedural or ablation schematics, highlight only the structure actually manipulated in that condition so readers cannot confuse control and treatment layers. Keep camera angles, crops, and baseline sets consistent across overview, close-up, and field-overlay panels.
-- **Transparent anomalies and failures**: Never drop or silently score failed runs as zero. Keep dead, degraded, or inactive channels/samples labeled symmetrically, and report aggregate means both including and excluding them when relevant. Put regressions, limits, and missing controls on equal footing with wins, and keep claims restrained.
-- **Tight deadlines**: When time is short or a deck was already reviewed, make strictly minimal/additive edits and deliver the single highest-impact fix or figure first.
-
-## Review Before Delivering
-
-1. Inspect every rendered figure and slide with vision for semantic correctness (does the plotted layer/condition match its label?), legible vector/colorbar thresholds, landmark alignment against reference figures, and crops that do not clip relevant regions—not just layout overlap.
-2. For external-facing reports or major recurring updates, have a **fresh-context reader** (with no prior thread context, matching the target audience) read the draft and flag unexplained jargon, unreferenced figures, hidden context, or irrelevant details.
+- **MIT EECS CommKit**: [Slide Presentation](https://mitcommlab.mit.edu/eecs/commkit/slideshow/) (standalone titles, single-message slides, audience goals), [Figure Design](https://mitcommlab.mit.edu/eecs/commkit/figure-design/) (signal-to-noise, setting-specific figures, annotated examples), [Elevator Pitch](https://mitcommlab.mit.edu/eecs/commkit/elevator-pitch/) (concise non-specialist framing).

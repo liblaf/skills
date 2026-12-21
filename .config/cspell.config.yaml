@@ -9,6 +9,7 @@ maxFileSize: 500KB
 useGitignore: true
 words:
   - diátaxis
+  - eecs
   - jaxtyping
   - liblaf
   - pydantic
