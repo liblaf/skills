@@ -1,16 +1,20 @@
 ---
 name: report
-description: Write or update audience-facing progress reports, research summaries, and presentation slide decks. Use when producing weekly updates, external stakeholder reports (such as clinician or advisor briefings), or slides so deliverables stay visual, accurate, and tailored to the reader without leaking internal QA noise.
+description: Write or update audience-facing progress reports, project overviews, and presentation slide decks. Use for recurring updates (weekly Notion notes or slides) and cold-start briefings for readers unfamiliar with the project, rather than chat replies or living software docs.
 ---
 
 # Reports and Slides
 
-Check recent prior reports or decks first to match established tone, length, and table layout. Decide the target audience before writing (for example, a lab advisor, an external collaborator without implementation context, or a non-specialist) and filter every section, number, and figure through what that audience needs to understand or decide.
+Choose both the narrative arc and the medium before drafting, and filter every section, number, and figure through what the target audience needs to understand or decide.
 
-## Pick the Right Mode
+## Pick Narrative and Medium
 
-- **Standalone written report**: The reader reads without a speaker. Reference every figure in prose and briefly explain how to read it (axes, colors, layers, and what to notice). Introduce the raw input dataset or problem setup and any exclusions before showing results, and keep tone direct and plain rather than stiff or essay-like.
-- **Spoken presentation slides**: The speaker supplies the narrative. Keep text to crisp titles, figure labels, and short visual callouts—delete detailed explanatory paragraphs. For recurring updates, reuse the prior deck's exact table schema, ordering, and color coding so readers can compare immediately.
+Combine one **narrative** (audience context) with one **medium** (reading mode):
+
+- **Recurring update** (weekly Notion notes or slides): Check recent prior updates first and reuse their table schema, ordering, metric definitions, and color coding so readers compare immediately. Lead with what changed since last time, anomalies or regressions, blockers, and next steps—do not re-explain settled project background.
+- **Cold-start overview** (project briefings or decks for unfamiliar readers): Assume zero prior context. Move from problem motivation and target goals, to a small mental model (2–4 core concepts) and real-world reference, to representative results, limits, and roadmap. Strip chronological version history (no "improved over last week's v3") and internal shorthand.
+- **Standalone written** (Notion or written reports): The reader has no speaker. Reference every figure in prose and briefly explain how to read it (axes, colors, layers, and what to notice). Introduce the raw input dataset or problem setup and any exclusions before showing results, and keep tone direct and plain rather than stiff or essay-like.
+- **Spoken slides** (presentations): The speaker supplies the narrative. Keep slides to takeaway titles, visual anchors, and short callouts—delete detailed explanatory paragraphs and move supporting detail to speaker notes or an appendix.
 
 ## Show Only What the Reader Needs
 

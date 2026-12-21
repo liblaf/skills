@@ -9,10 +9,13 @@ maxFileSize: 500KB
 useGitignore: true
 words:
   - diátaxis
+  - jaxtyping
   - liblaf
   - pydantic
   - pyproject
   - pytest
   - rumdl
+  - socialify
   - stylua
+  - wadler
   - zizmor

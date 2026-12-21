@@ -7,7 +7,7 @@ Five [Agent Skills](https://agentskills.io/) for agent workflows, documentation,
 | [`human-in-the-loop`](skills/human-in-the-loop/SKILL.md)         | **Decide as you go.** Discuss trade-offs with your agent while background workers test alternatives. Choose what to keep as results come in.             |
 | [`human-out-of-the-loop`](skills/human-out-of-the-loop/SKILL.md) | **Review when you return.** Agree on a goal, limits, and how to judge results. The agent runs experiments and records what worked, what failed, and why. |
 | [`docs`](skills/docs/SKILL.md)                                   | **Write for humans.** Structure READMEs and Diátaxis docs for reader understanding, separate from the scripts used to verify them.                       |
-| [`report`](skills/report/SKILL.md)                               | **Tailor to the audience.** Build progress reports and spoken slides with honest visuals and zero leaked internal QA noise.                              |
+| [`report`](skills/report/SKILL.md)                               | **Tailor to the audience.** Build recurring updates, project overviews, and slides with honest visuals and zero leaked internal QA noise.                |
 | [`python`](skills/python/SKILL.md)                               | **Fill the linter gaps.** Apply readable typing, structured data modeling, and minimal tooling conventions beyond `ruff` and `ty`.                       |
 
 ## Get started
