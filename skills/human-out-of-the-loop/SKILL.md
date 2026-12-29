@@ -20,7 +20,10 @@ Verify the base branch has the latest authoritative setup and briefly survey pri
 
 Pick the simplest experiment that informs the next decision; log unrelated side issues and keep moving.
 
-- **Core effect first**: Prove the primary effect before ablations. Delegate heavy work across isolated worktrees, use available compute hosts sensibly, and pilot before large batches.
+- **Never stall on user silence**: Once the upfront contract is set, execute and iterate continuously without asking permission to run exploratory probes or compute batches; pause only on the agreed approval gates.
+- **Preflight before burning compute**: Assemble runs from clean defaults rather than chain-copying old scratch scripts, audit assembled code/constraints/inputs first, and smoke-test the core mechanism fast before launching long optimization runs.
+- **Core effect first, subtract before adding**: Prove the primary single-case effect visually under strict constraints before scaling to multi-case sweeps or ablations. Attack the largest error first, justify why a simpler model fails before adding components, and prune unearning complexity periodically.
+- **Strict constraint honesty**: Never silently relax target constraints or mix relaxed/oracle baselines with strict runs—label every control regime prominently.
 - **Clear metric**: Iterate against a matched baseline, keep demonstrable wins, discard failed attempts, and simplify surviving code periodically.
 - **Fuzzy goal**: Never invent a proxy to auto-pick a winner. Explore distinct approaches across worktrees, save comparable artifacts, and leave candidate branches unmerged for the user.
 - **Stay auditable**: Bound loops sensibly, periodically check drift against the real goal, and maintain a compact local decision trail (tried, why, evidence, status).
